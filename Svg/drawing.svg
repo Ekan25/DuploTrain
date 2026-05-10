@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="drawing.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="2.0186728"
+     inkscape:cx="363.85292"
+     inkscape:cy="459.46029"
+     inkscape:window-width="2560"
+     inkscape:window-height="1351"
+     inkscape:window-x="2551"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="copy_rotate"
+       starting_point="100.2,130"
+       origin="95.000002,130"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1.2"
+       lpesatellites=""
+       method="normal"
+       num_copies="8"
+       starting_angle="0"
+       rotation_angle="45"
+       gap="-0.01"
+       copies_to_360="true"
+       mirror_copies="false"
+       split_items="false"
+       link_styles="false" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+       d="m 95,101.82617 c -15.48942,0 -28.173828,12.68441 -28.173828,28.17383 0,15.48942 12.684408,28.17383 28.173828,28.17383 15.48942,0 28.17383,-12.68441 28.17383,-28.17383 0,-15.48942 -12.68441,-28.17383 -28.17383,-28.17383 z m 0,12 c 9.00414,0 16.17383,7.16969 16.17383,16.17383 0,9.00414 -7.16969,16.17383 -16.17383,16.17383 -9.004138,0 -16.173828,-7.16969 -16.173828,-16.17383 0,-9.00414 7.16969,-16.17383 16.173828,-16.17383 z"
+       id="path1" />
+    <path
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;stroke:#41944e;stroke-opacity:1;fill:#37377f;fill-opacity:1"
+       d="m 95,71.5 a 6,6 0 0 0 -6,6 v 15 a 6,6 0 0 0 6,6 6,6 0 0 0 6,-6 v -15 a 6,6 0 0 0 -6,-6 z M 57.876953,86.876953 a 6,6 0 0 0 -4.242187,1.757813 6,6 0 0 0 0,8.484375 l 10.605468,10.607419 a 6,6 0 0 0 8.486328,0 6,6 0 0 0 0,-8.486326 L 62.119141,88.634766 a 6,6 0 0 0 -4.242188,-1.757813 z m 74.246097,0 a 6,6 0 0 0 -4.24219,1.757813 l -10.60742,10.605468 a 6,6 0 0 0 0,8.486326 6,6 0 0 0 8.48633,0 l 10.60546,-10.607419 a 6,6 0 0 0 0,-8.484375 6,6 0 0 0 -4.24218,-1.757813 z M 42.5,124 a 6,6 0 0 0 -6,6 6,6 0 0 0 6,6 h 15 a 6,6 0 0 0 6,-6 6,6 0 0 0 -6,-6 z m 90,0 a 6,6 0 0 0 -6,6 6,6 0 0 0 6,6 h 15 a 6,6 0 0 0 6,-6 6,6 0 0 0 -6,-6 z m -64.015625,26.51562 a 6,6 0 0 0 -4.244141,1.75782 l -10.605468,10.60742 a 6,6 0 0 0 0,8.48437 6,6 0 0 0 8.484375,0 l 10.607421,-10.60546 a 6,6 0 0 0 0,-8.48633 6,6 0 0 0 -4.242187,-1.75782 z m 53.031255,0 a 6,6 0 0 0 -4.24219,1.75782 6,6 0 0 0 0,8.48633 l 10.60742,10.60546 a 6,6 0 0 0 8.48437,0 6,6 0 0 0 0,-8.48437 l -10.60546,-10.60742 a 6,6 0 0 0 -4.24414,-1.75782 z M 95,161.5 a 6,6 0 0 0 -6,6 v 15 a 6,6 0 0 0 6,6 6,6 0 0 0 6,-6 v -15 a 6,6 0 0 0 -6,-6 z"
+       id="path2" />
+  </g>
+</svg>

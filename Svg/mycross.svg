@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800px"
+   height="800px"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="mycross.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.41625"
+     inkscape:cx="399.64695"
+     inkscape:cy="400"
+     inkscape:window-width="2560"
+     inkscape:window-height="1351"
+     inkscape:window-x="2551"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;fill:#ffffff;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1;stroke:#00140a;stroke-opacity:1;stroke-width:0.06;stroke-dasharray:none;fill-opacity:1"
+     d="M 12,1.875 C 6.4214441,1.875 1.875,6.4214441 1.875,12 1.875,17.578591 6.4214502,22.125 12,22.125 17.578585,22.125 22.125,17.578585 22.125,12 22.125,6.4214502 17.578591,1.875 12,1.875 Z m 0,2.25 c 4.362609,0 7.875,3.5124298 7.875,7.875 0,4.362615 -3.512385,7.875 -7.875,7.875 C 7.6374298,19.875 4.125,16.362609 4.125,12 4.125,7.6374359 7.6374359,4.125 12,4.125 Z m -4,2.75 a 1.125,1.125 0 0 0 -0.7949219,0.3300781 1.125,1.125 0 0 0 0,1.5898438 L 10.410156,12 7.2050781,15.205078 a 1.125,1.125 0 0 0 0,1.589844 1.125,1.125 0 0 0 1.5898438,0 L 12,13.589844 l 3.205078,3.205078 a 1.125,1.125 0 0 0 1.589844,0 1.125,1.125 0 0 0 0,-1.589844 L 13.589844,12 16.794922,8.7949219 a 1.125,1.125 0 0 0 0,-1.5898438 1.125,1.125 0 0 0 -1.589844,0 L 12,10.410156 8.7949219,7.2050781 A 1.125,1.125 0 0 0 8,6.875 Z"
+     id="path1" />
+</svg>

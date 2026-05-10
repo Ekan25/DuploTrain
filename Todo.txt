@@ -1,0 +1,15 @@
+Step1
+*Sticks
+*Rundade knappar
+*ButtonBase2
+*Lighthouse
+
+Step2
+*Bottom
+*Batterier
+*Kort
+*OnOff
+
+Step3
+Printa
+Iterera

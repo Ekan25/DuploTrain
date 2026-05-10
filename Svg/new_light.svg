@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="new_light.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="2.0186728"
+     inkscape:cx="294.50042"
+     inkscape:cy="473.82616"
+     inkscape:window-width="2560"
+     inkscape:window-height="1351"
+     inkscape:window-x="2551"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true"
+       dotted="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="copy_rotate"
+       starting_point="102.96289,135"
+       origin="100,135"
+       id="path-effect9"
+       is_visible="true"
+       lpeversion="1.2"
+       lpesatellites=""
+       method="normal"
+       num_copies="8"
+       starting_angle="0"
+       rotation_angle="45"
+       gap="-0.01"
+       copies_to_360="true"
+       mirror_copies="false"
+       split_items="false"
+       link_styles="false" />
+    <marker
+       markerWidth="11.898"
+       markerHeight="29.286"
+       refX="9.4488189"
+       refY="66.141732"
+       orient="auto"
+       id="marker3"
+       viewBox="0 0 18.89760017 132.28343127"
+       preserveAspectRatio="none">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:18.8976;stroke-linecap:round;stroke-dasharray:none"
+         d="M 9.4488189,122.83465 V 9.4488189"
+         id="path3-8" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="path1"
+       style="opacity:1"
+       inkscape:export-filename="path1.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#ffffff;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="M 121.8651,135 A 21.865097,22.389372 0 0 1 100,157.38937 21.865097,22.389372 0 0 1 78.134903,135 21.865097,22.389372 0 0 1 100,112.61063 21.865097,22.389372 0 0 1 121.8651,135 Z"
+         id="path4" />
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 100,109.09766 c -14.019572,0 -25.376953,11.68319 -25.376953,25.90234 0,14.21915 11.357381,25.90234 25.376953,25.90234 14.01957,0 25.37695,-11.68319 25.37695,-25.90234 0,-14.21915 -11.35738,-25.90234 -25.37695,-25.90234 z m 0,7.02539 c 10.13195,0 18.35352,8.36549 18.35352,18.87695 0,10.51146 -8.22157,18.87695 -18.35352,18.87695 -10.131947,0 -18.353516,-8.36549 -18.353516,-18.87695 0,-10.51146 8.221569,-18.87695 18.353516,-18.87695 z"
+         id="path5" />
+    </g>
+    <path
+       style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+       d="M 100,87.037109 C 98.363551,87.036893 97.036893,88.363551 97.037109,90 v 12.11719 c 8.61e-4,1.63569 1.327204,2.96116 2.962891,2.96094 1.63569,2.2e-4 2.96203,-1.32525 2.96289,-2.96094 V 90 C 102.96311,88.363551 101.63645,87.036894 100,87.037109 Z M 66.085115,101.08511 c -1.157297,1.157 -1.157297,3.03317 0,4.19017 l 8.568147,8.56814 c 1.157214,1.156 3.032328,1.15538 4.188781,-0.001 1.156757,-1.15645 1.157375,-3.03156 0.0014,-4.18878 l -8.568148,-8.56814 c -1.156991,-1.157301 -3.033168,-1.157302 -4.190159,-1e-5 z M 52.037109,135 c -2.16e-4,1.63645 1.326442,2.96311 2.962891,2.96289 h 12.11719 c 1.635687,-8.6e-4 2.961156,-1.3272 2.96094,-2.96289 2.16e-4,-1.63569 -1.325253,-2.96203 -2.96094,-2.96289 H 55 c -1.636449,-2.2e-4 -2.963106,1.32644 -2.962891,2.96289 z m 14.048006,33.91489 c 1.156991,1.15729 3.033169,1.15729 4.19016,0 l 8.568147,-8.56815 c 1.155997,-1.15722 1.155379,-3.03233 -0.0014,-4.18878 -1.156453,-1.15676 -3.031566,-1.15738 -4.188781,-0.001 l -8.568147,8.56815 c -1.157296,1.15699 -1.157297,3.03316 0,4.19016 z M 100,182.96289 c 1.63645,2.2e-4 2.96311,-1.32644 2.96289,-2.96289 v -12.11719 c -8.6e-4,-1.63569 -1.3272,-2.96116 -2.96289,-2.96094 -1.635687,-2.2e-4 -2.962029,1.32525 -2.96289,2.96094 V 180 c -2.16e-4,1.63645 1.326441,2.96311 2.96289,2.96289 z m 33.91489,-14.048 c 1.15729,-1.157 1.15729,-3.03317 0,-4.19017 l -8.56815,-8.56814 c -1.15722,-1.156 -3.03233,-1.15538 -4.18878,0.001 -1.15676,1.15645 -1.15738,3.03156 -0.001,4.18878 l 8.56815,8.56814 c 1.15699,1.1573 3.03316,1.1573 4.19016,1e-5 z M 147.96289,135 c 2.2e-4,-1.63645 -1.32644,-2.96311 -2.96289,-2.96289 h -12.11719 c -1.63569,8.6e-4 -2.96116,1.3272 -2.96094,2.96289 -2.2e-4,1.63569 1.32525,2.96203 2.96094,2.96289 H 145 c 1.63645,2.2e-4 2.96311,-1.32644 2.96289,-2.96289 z m -14.048,-33.91489 c -1.157,-1.157292 -3.03317,-1.157292 -4.19017,0 l -8.56814,8.56815 c -1.156,1.15722 -1.15538,3.03233 0.001,4.18878 1.15645,1.15676 3.03156,1.15738 4.18878,0.001 l 8.56814,-8.56815 c 1.1573,-1.15699 1.1573,-3.03316 1e-5,-4.19016 z"
+       id="path8"
+       inkscape:path-effect="#path-effect9"
+       inkscape:original-d="M 100,87.037109 A 2.9625001,2.9625001 0 0 0 97.037109,90 v 12.11719 A 2.9625001,2.9625001 0 0 0 100,105.07813 a 2.9625001,2.9625001 0 0 0 2.96289,-2.96094 V 90 A 2.9625001,2.9625001 0 0 0 100,87.037109 Z" />
+  </g>
+</svg>
